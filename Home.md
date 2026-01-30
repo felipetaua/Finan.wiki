@@ -10,4 +10,4 @@ Esta Wiki contém toda a documentação técnica, decisões de design e regras d
 * [[Estrutura de Dados e API]]
 
 ### Visão do Produto
-O Finan não é apenas um gerenciador de gastos; é uma ferramenta de **mudança comportamental**. Queremos que o usuário aprenda enquanto gerencia seus gastos, utilizando a gamificação como motor de retenção.
+O Finan não é apenas um gerenciador de gastos; é uma ferramenta de **mudança comportamental**. Queremos que o usuário aprenda enquanto gerencia, utilizando a gamificação como motor de retenção.
