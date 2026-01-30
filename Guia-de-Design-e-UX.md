@@ -1,4 +1,4 @@
-# 🎨 Guia de Design e UX
+# Guia de Design e UX
 
 Nossa interface é guiada pela simplicidade. O usuário deve conseguir registrar um gasto em menos de 5 segundos.
 
@@ -14,5 +14,5 @@ Nossa interface é guiada pela simplicidade. O usuário deve conseguir registrar
 ### Fluxo do Usuário (MVP)
 1. Onboarding (Introdução à proposta)
 2. Login/Cadastro
-3. Dashboard (Visão Geral)
-4. Trilha (Conteúdo Educativo)
+3. Trilha (Conteúdo Educativo)
+4. Controle de Gastos
